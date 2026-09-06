@@ -21,7 +21,7 @@ impl FilePickerRequests {
                 .with_plugin_url("filepicker")
                 .with_plugin_config(config)
                 .new_plugin_instance_should_have_pane_title(
-                    "Select a a folder in which to create the new plugin...",
+                    "Select a folder in which to create the new plugin...",
                 )
                 .with_args(args),
         );
